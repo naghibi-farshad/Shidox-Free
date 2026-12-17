@@ -1,45 +1,45 @@
 {
   "version": 1,
   "brand": "Shidox Free",
-  "lastRun": "2026-12-17T01:23:48+00:00",
-  "total": 185,
-  "fresh24h": 39,
-  "npvFiles": 10,
-  "npvLinks": 189,
+  "lastRun": "2026-12-17T11:37:16+00:00",
+  "total": 205,
+  "fresh24h": 20,
+  "npvFiles": 11,
+  "npvLinks": 209,
   "updateEveryHours": 5,
   "retentionHours": 48,
   "perChannel": [
     {
       "id": "vpn_Click",
-      "count": 88,
-      "fresh": 42,
+      "count": 93,
+      "fresh": 48,
       "ok": true,
       "error": null
     },
     {
       "id": "FreakConfig",
       "count": 9,
-      "fresh": 39,
+      "fresh": 35,
       "ok": true,
       "error": null
     },
     {
       "id": "V2RAYROZ",
-      "count": 9,
+      "count": 11,
       "fresh": 11,
       "ok": true,
       "error": null
     },
     {
       "id": "prrofile_purple",
-      "count": 17,
-      "fresh": 7,
+      "count": 23,
+      "fresh": 10,
       "ok": true,
       "error": null
     },
     {
       "id": "V2rayBaaz",
-      "count": 28,
+      "count": 30,
       "fresh": 20,
       "ok": true,
       "error": null
@@ -67,15 +67,15 @@
     },
     {
       "id": "irCONFIG",
-      "count": 19,
+      "count": 22,
       "fresh": 62,
       "ok": true,
       "error": null
     },
     {
       "id": "ConfigX2ray",
-      "count": 11,
-      "fresh": 94,
+      "count": 13,
+      "fresh": 107,
       "ok": true,
       "error": null
     }
