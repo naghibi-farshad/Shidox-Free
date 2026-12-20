@@ -1,9 +1,9 @@
 {
   "version": 1,
   "brand": "Shidox Free",
-  "lastRun": "2026-12-19T22:58:00+00:00",
-  "total": 253,
-  "fresh24h": 41,
+  "lastRun": "2026-12-20T04:49:17+00:00",
+  "total": 246,
+  "fresh24h": 13,
   "npvFiles": 10,
   "npvLinks": 140,
   "updateEveryHours": 5,
@@ -32,14 +32,14 @@
     },
     {
       "id": "prrofile_purple",
-      "count": 27,
-      "fresh": 10,
+      "count": 23,
+      "fresh": 9,
       "ok": true,
       "error": null
     },
     {
       "id": "V2rayBaaz",
-      "count": 21,
+      "count": 23,
       "fresh": 22,
       "ok": true,
       "error": null
@@ -53,7 +53,7 @@
     },
     {
       "id": "V2rayng_Fast",
-      "count": 7,
+      "count": 4,
       "fresh": 8,
       "ok": true,
       "error": null
@@ -61,20 +61,20 @@
     {
       "id": "v2ray26",
       "count": 3,
-      "fresh": 3,
+      "fresh": 2,
       "ok": true,
       "error": null
     },
     {
       "id": "irCONFIG",
-      "count": 11,
+      "count": 4,
       "fresh": 47,
       "ok": true,
       "error": null
     },
     {
       "id": "ConfigX2ray",
-      "count": 57,
+      "count": 62,
       "fresh": 111,
       "ok": true,
       "error": null
