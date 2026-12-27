@@ -1,9 +1,9 @@
 {
   "version": 1,
   "brand": "Shidox Free",
-  "lastRun": "2026-12-26T23:36:57+00:00",
-  "total": 245,
-  "fresh24h": 55,
+  "lastRun": "2026-12-27T05:32:43+00:00",
+  "total": 252,
+  "fresh24h": 7,
   "npvFiles": 11,
   "npvLinks": 191,
   "updateEveryHours": 5,
@@ -18,8 +18,8 @@
     },
     {
       "id": "FreakConfig",
-      "count": 2,
-      "fresh": 22,
+      "count": 6,
+      "fresh": 30,
       "ok": true,
       "error": null
     },
@@ -39,7 +39,7 @@
     },
     {
       "id": "V2rayBaaz",
-      "count": 23,
+      "count": 26,
       "fresh": 25,
       "ok": true,
       "error": null
